@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Client</title>
+    <style>
+        #poke{
+            position: absolute;
+            right:2rem;
+            top: 1rem;
+            background-color: red;
+            color:white;
+            visibility: hidden;
+            font-size: 3rem;
+            font-family: 'Comic Sans MS', cursive;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        #poke_b{
+            background-color: red;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <div id="poke">You've been poked!</div>
+    <h1>WebSocket Client</h1>
+    <input type="text" id="message" placeholder="Type a message">
+    <button id="send">Send</button>
+    <button id="poke_b">POKE</button>
+    <div id="messages"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
